@@ -1,0 +1,9 @@
+name: macos probe
+on:
+  workflow_dispatch:
+jobs:
+  macos26:
+    runs-on: macos-26
+    timeout-minutes: 5
+    steps:
+      - run: sw_vers && uname -a && xcodebuild -version
